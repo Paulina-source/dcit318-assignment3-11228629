@@ -1,0 +1,15 @@
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\bin\Debug\net8.0\EntityManagement.exe
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\bin\Debug\net8.0\EntityManagement.deps.json
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\bin\Debug\net8.0\EntityManagement.runtimeconfig.json
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\bin\Debug\net8.0\EntityManagement.dll
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\bin\Debug\net8.0\EntityManagement.pdb
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\obj\Debug\net8.0\EntityManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\obj\Debug\net8.0\EntityManagement.AssemblyInfoInputs.cache
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\obj\Debug\net8.0\EntityManagement.AssemblyInfo.cs
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\obj\Debug\net8.0\EntityManagement.csproj.CoreCompileInputs.cache
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\obj\Debug\net8.0\EntityManagement.sourcelink.json
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\obj\Debug\net8.0\EntityManagement.dll
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\obj\Debug\net8.0\refint\EntityManagement.dll
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\obj\Debug\net8.0\EntityManagement.pdb
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\obj\Debug\net8.0\EntityManagement.genruntimeconfig.cache
+C:\Users\GRCS DEP. SG\Desktop\dcit318-assignment3-11228629\EntityManagement\EntityManagement\obj\Debug\net8.0\ref\EntityManagement.dll
